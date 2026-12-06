@@ -10,7 +10,7 @@ dynamic = ["version"]
 description = "Key-aligned spreadsheet diff: reordered rows and renamed columns are not changes."
 readme = "README.md"
 requires-python = ">=3.11"
-license = "Apache-2.0"
+license = "MIT"
 license-files = ["LICENSE"]
 authors = [{ name = "sheetdiff contributors" }]
 keywords = [

@@ -248,4 +248,4 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) before sending a patch. Module layout (`
 
 ## License
 
-Apache-2.0, see [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE).

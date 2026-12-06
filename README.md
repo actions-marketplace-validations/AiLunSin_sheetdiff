@@ -250,4 +250,4 @@ coverage run -m unittest discover -s tests && coverage report   # 门槛 88%
 
 ## 许可证
 
-Apache-2.0，见 [LICENSE](LICENSE)。
+MIT，见 [LICENSE](LICENSE)。

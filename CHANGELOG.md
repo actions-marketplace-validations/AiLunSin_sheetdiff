@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Changed
+
+- 许可证由 Apache-2.0 改为 MIT。
+
 ### Docs
 
 - 十份文档（README 中英、CHANGELOG、CONTRIBUTING、`docs/` 六份）统一改了一遍文风：破折号当连词、
